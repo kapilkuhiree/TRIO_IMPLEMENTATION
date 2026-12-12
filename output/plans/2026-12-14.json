@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-11T02:58:00.599769+00:00",
+  "generated_at": "2026-12-12T02:58:22.699280+00:00",
   "trading_mode": "options_intraday",
   "asset": "options",
   "candidates": [],
@@ -49,7 +49,7 @@
     "source": {
       "source": "yfinance",
       "symbol": "^NSEI",
-      "fetched_at": "2026-12-11T02:58:01.395145+00:00"
+      "fetched_at": "2026-12-12T02:58:23.033925+00:00"
     }
   },
   "execution_ready": false,
