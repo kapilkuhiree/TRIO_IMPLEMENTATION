@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T07:24:45.622207+00:00",
+  "retrieved_at": "2026-12-15T07:12:18.641641+00:00",
   "symbol": "NIFTY",
-  "underlying": 25620.9,
+  "underlying": 25934.55,
   "requested_expiries": [
-    "08-Dec-2026",
-    "15-Dec-2026"
+    "15-Dec-2026",
+    "22-Dec-2026"
   ],
   "responses": [
     {
-      "requested_expiry": "08-Dec-2026",
+      "requested_expiry": "15-Dec-2026",
       "path": "/api/option-chain-v3",
       "http_status": 200,
       "success": true,
-      "strike_rows": 134,
-      "ce_records": 134,
-      "pe_records": 134,
+      "strike_rows": 118,
+      "ce_records": 118,
+      "pe_records": 118,
       "validation_failures": [],
       "raw_expiry_dates": [
-        "08-Dec-2026",
         "15-Dec-2026",
         "22-Dec-2026",
         "29-Dec-2026",
         "05-Jan-2027",
+        "12-Jan-2027",
         "25-Jan-2027",
         "23-Feb-2027",
         "30-Mar-2027",
@@ -39,7 +39,7 @@
       ]
     },
     {
-      "requested_expiry": "15-Dec-2026",
+      "requested_expiry": "22-Dec-2026",
       "path": "/api/option-chain-v3",
       "http_status": 200,
       "success": true,
@@ -48,11 +48,11 @@
       "pe_records": 118,
       "validation_failures": [],
       "raw_expiry_dates": [
-        "08-Dec-2026",
         "15-Dec-2026",
         "22-Dec-2026",
         "29-Dec-2026",
         "05-Jan-2027",
+        "12-Jan-2027",
         "25-Jan-2027",
         "23-Feb-2027",
         "30-Mar-2027",
@@ -81,17 +81,17 @@
     }
   ],
   "expiry_status": {
-    "08-Dec-2026": {
-      "expiry": "08-Dec-2026",
+    "15-Dec-2026": {
+      "expiry": "15-Dec-2026",
       "listed_by_exchange": true,
-      "strike_rows": 134,
-      "ce_records": 134,
-      "pe_records": 134,
+      "strike_rows": 118,
+      "ce_records": 118,
+      "pe_records": 118,
       "usable": true,
       "reason": "usable_strikes"
     },
-    "15-Dec-2026": {
-      "expiry": "15-Dec-2026",
+    "22-Dec-2026": {
+      "expiry": "22-Dec-2026",
       "listed_by_exchange": true,
       "strike_rows": 118,
       "ce_records": 118,
