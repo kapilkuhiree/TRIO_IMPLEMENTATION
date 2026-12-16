@@ -1,0 +1,3633 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T05:52:06.147525+00:00",
+  "trading_mode": "options_intraday",
+  "asset": "options",
+  "candidates": [],
+  "option_candidates": [],
+  "option_chain": {
+    "underlying": 25780.5,
+    "symbol": "NIFTY",
+    "expiries": [
+      "22-Dec-2026",
+      "29-Dec-2026",
+      "05-Jan-2027",
+      "12-Jan-2027",
+      "19-Jan-2027",
+      "25-Jan-2027",
+      "23-Feb-2027",
+      "30-Mar-2027",
+      "29-Jun-2027",
+      "28-Sep-2027",
+      "28-Dec-2027",
+      "27-Jun-2028",
+      "26-Dec-2028",
+      "26-Jun-2029",
+      "24-Dec-2029",
+      "25-Jun-2030",
+      "31-Dec-2030",
+      "24-Jun-2031"
+    ],
+    "by_expiry": {
+      "22-Dec-2026": [
+        {
+          "strike": 22850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 3074.4,
+            "bidPrice": 2892.55,
+            "askPrice": 3011.15,
+            "openInterest": 60,
+            "changeOI": 3,
+            "iv": 74.84,
+            "volume": 3,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.0,
+            "bidPrice": 0.95,
+            "askPrice": 1.0,
+            "openInterest": 5394,
+            "changeOI": 1041,
+            "iv": 34.72,
+            "volume": 8774,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 22900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2860.75,
+            "bidPrice": 2886.15,
+            "askPrice": 2971.55,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 2,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.0,
+            "bidPrice": 1.0,
+            "askPrice": 1.05,
+            "openInterest": 1033,
+            "changeOI": 456,
+            "iv": 34.16,
+            "volume": 2266,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 22950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2789.0,
+            "askPrice": 2919.45,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 77.94,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.0,
+            "bidPrice": 1.0,
+            "askPrice": 1.05,
+            "openInterest": 401,
+            "changeOI": 179,
+            "iv": 33.76,
+            "volume": 659,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2840.0,
+            "bidPrice": 2779.2,
+            "askPrice": 2811.95,
+            "openInterest": 244,
+            "changeOI": -15,
+            "iv": 52.16,
+            "volume": 23,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.0,
+            "bidPrice": 1.0,
+            "askPrice": 1.05,
+            "openInterest": 14034,
+            "changeOI": 2546,
+            "iv": 33.19,
+            "volume": 20572,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2549.95,
+            "askPrice": 2860.55,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 75.85,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.1,
+            "bidPrice": 1.05,
+            "askPrice": 1.1,
+            "openInterest": 271,
+            "changeOI": 104,
+            "iv": 32.78,
+            "volume": 428,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2503.2,
+            "askPrice": 2788.75,
+            "openInterest": 5,
+            "changeOI": 0,
+            "iv": 76.55,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.1,
+            "bidPrice": 1.05,
+            "askPrice": 1.15,
+            "openInterest": 245,
+            "changeOI": 40,
+            "iv": 32.21,
+            "volume": 583,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2457.2,
+            "askPrice": 2759.55,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 73.72,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.15,
+            "bidPrice": 1.1,
+            "askPrice": 1.15,
+            "openInterest": 97,
+            "changeOI": 43,
+            "iv": 31.79,
+            "volume": 263,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2491.4,
+            "askPrice": 2713.1,
+            "openInterest": 8,
+            "changeOI": 0,
+            "iv": 67.89,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.15,
+            "bidPrice": 1.05,
+            "askPrice": 1.15,
+            "openInterest": 577,
+            "changeOI": 291,
+            "iv": 31.08,
+            "volume": 1733,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2365.2,
+            "askPrice": 2659.0,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 71.05,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.15,
+            "bidPrice": 1.05,
+            "askPrice": 1.15,
+            "openInterest": 929,
+            "changeOI": 766,
+            "iv": 30.66,
+            "volume": 1785,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2318.3,
+            "askPrice": 2531.55,
+            "openInterest": 130,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.15,
+            "bidPrice": 1.15,
+            "askPrice": 1.25,
+            "openInterest": 483,
+            "changeOI": 132,
+            "iv": 30.09,
+            "volume": 1058,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2270.45,
+            "askPrice": 2558.8,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 69.68,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.2,
+            "bidPrice": 1.15,
+            "askPrice": 1.2,
+            "openInterest": 525,
+            "changeOI": 492,
+            "iv": 29.91,
+            "volume": 1018,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2213.5,
+            "askPrice": 2508.0,
+            "openInterest": 108,
+            "changeOI": 0,
+            "iv": 71.44,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.25,
+            "bidPrice": 1.25,
+            "askPrice": 1.3,
+            "openInterest": 1855,
+            "changeOI": 1544,
+            "iv": 29.33,
+            "volume": 5590,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2147.55,
+            "askPrice": 2458.85,
+            "openInterest": 68,
+            "changeOI": 0,
+            "iv": 73.11,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.3,
+            "bidPrice": 1.25,
+            "askPrice": 1.35,
+            "openInterest": 262,
+            "changeOI": 188,
+            "iv": 28.76,
+            "volume": 567,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2312.95,
+            "bidPrice": 2294.3,
+            "askPrice": 2313.5,
+            "openInterest": 776,
+            "changeOI": 0,
+            "iv": 24.01,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.35,
+            "bidPrice": 1.3,
+            "askPrice": 1.35,
+            "openInterest": 28638,
+            "changeOI": 1931,
+            "iv": 28.3,
+            "volume": 43804,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2239.9,
+            "askPrice": 2273.4,
+            "openInterest": 13,
+            "changeOI": 0,
+            "iv": 68.68,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.4,
+            "bidPrice": 1.35,
+            "askPrice": 1.45,
+            "openInterest": 257,
+            "changeOI": 142,
+            "iv": 27.84,
+            "volume": 1145,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2185.05,
+            "askPrice": 2223.3,
+            "openInterest": 99,
+            "changeOI": 0,
+            "iv": 67.81,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.45,
+            "bidPrice": 1.4,
+            "askPrice": 1.45,
+            "openInterest": 2340,
+            "changeOI": 749,
+            "iv": 27.26,
+            "volume": 6813,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2134.3,
+            "askPrice": 2173.25,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 64.54,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.5,
+            "bidPrice": 1.45,
+            "askPrice": 1.5,
+            "openInterest": 1473,
+            "changeOI": 1221,
+            "iv": 26.89,
+            "volume": 2828,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2084.1,
+            "askPrice": 2123.1,
+            "openInterest": 100,
+            "changeOI": 0,
+            "iv": 62.35,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.45,
+            "bidPrice": 1.4,
+            "askPrice": 1.45,
+            "openInterest": 4600,
+            "changeOI": 404,
+            "iv": 26.11,
+            "volume": 11032,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23750.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2034.1,
+            "askPrice": 2073.0,
+            "openInterest": 59,
+            "changeOI": 0,
+            "iv": 63.06,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.55,
+            "bidPrice": 1.45,
+            "askPrice": 1.55,
+            "openInterest": 949,
+            "changeOI": 368,
+            "iv": 25.83,
+            "volume": 1349,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23800.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1989.75,
+            "askPrice": 2023.05,
+            "openInterest": 199,
+            "changeOI": 0,
+            "iv": 62.65,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.6,
+            "bidPrice": 1.55,
+            "askPrice": 1.6,
+            "openInterest": 10321,
+            "changeOI": 2269,
+            "iv": 25.34,
+            "volume": 12580,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2000.0,
+            "bidPrice": 1934.45,
+            "askPrice": 1973.0,
+            "openInterest": 9,
+            "changeOI": 1,
+            "iv": 40.82,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.6,
+            "bidPrice": 1.6,
+            "askPrice": 1.65,
+            "openInterest": 1465,
+            "changeOI": 649,
+            "iv": 24.75,
+            "volume": 3922,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1886.85,
+            "askPrice": 1923.15,
+            "openInterest": 100,
+            "changeOI": 0,
+            "iv": 59.77,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.65,
+            "bidPrice": 1.65,
+            "askPrice": 1.7,
+            "openInterest": 3701,
+            "changeOI": 784,
+            "iv": 24.26,
+            "volume": 13159,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 23950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1836.5,
+            "askPrice": 1873.0,
+            "openInterest": 9,
+            "changeOI": 0,
+            "iv": 58.24,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.6,
+            "bidPrice": 1.6,
+            "askPrice": 1.65,
+            "openInterest": 2021,
+            "changeOI": 1107,
+            "iv": 23.67,
+            "volume": 9179,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1808.0,
+            "bidPrice": 1800.75,
+            "askPrice": 1810.4,
+            "openInterest": 755,
+            "changeOI": -54,
+            "iv": 0.0,
+            "volume": 160,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.7,
+            "bidPrice": 1.7,
+            "askPrice": 1.75,
+            "openInterest": 59348,
+            "changeOI": 21505,
+            "iv": 23.25,
+            "volume": 116259,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1741.9,
+            "askPrice": 1773.0,
+            "openInterest": 6,
+            "changeOI": 0,
+            "iv": 56.67,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.7,
+            "bidPrice": 1.7,
+            "askPrice": 1.75,
+            "openInterest": 1982,
+            "changeOI": 1103,
+            "iv": 22.58,
+            "volume": 7093,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1685.55,
+            "askPrice": 1722.95,
+            "openInterest": 198,
+            "changeOI": 0,
+            "iv": 54.19,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.8,
+            "bidPrice": 1.75,
+            "askPrice": 1.8,
+            "openInterest": 5064,
+            "changeOI": 2206,
+            "iv": 22.07,
+            "volume": 17510,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1642.15,
+            "askPrice": 1672.65,
+            "openInterest": 6,
+            "changeOI": 0,
+            "iv": 54.75,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.85,
+            "bidPrice": 1.85,
+            "askPrice": 1.9,
+            "openInterest": 1576,
+            "changeOI": 895,
+            "iv": 21.69,
+            "volume": 5693,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1600.0,
+            "bidPrice": 1600.65,
+            "askPrice": 1614.3,
+            "openInterest": 50,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1.9,
+            "bidPrice": 1.9,
+            "askPrice": 1.95,
+            "openInterest": 15925,
+            "changeOI": 6256,
+            "iv": 21.17,
+            "volume": 45822,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1520.0,
+            "bidPrice": 1546.45,
+            "askPrice": 1562.4,
+            "openInterest": 5,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.0,
+            "bidPrice": 2.0,
+            "askPrice": 2.05,
+            "openInterest": 1861,
+            "changeOI": 1329,
+            "iv": 20.7,
+            "volume": 10303,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1487.75,
+            "askPrice": 1522.8,
+            "openInterest": 55,
+            "changeOI": 0,
+            "iv": 51.72,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.0,
+            "bidPrice": 1.95,
+            "askPrice": 2.0,
+            "openInterest": 40461,
+            "changeOI": 21412,
+            "iv": 20.03,
+            "volume": 88218,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1438.0,
+            "askPrice": 1472.6,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 50.37,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.15,
+            "bidPrice": 2.1,
+            "askPrice": 2.15,
+            "openInterest": 9355,
+            "changeOI": 7773,
+            "iv": 19.56,
+            "volume": 32080,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1388.4,
+            "askPrice": 1423.05,
+            "openInterest": 79,
+            "changeOI": 0,
+            "iv": 49.72,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.35,
+            "bidPrice": 2.35,
+            "askPrice": 2.4,
+            "openInterest": 19354,
+            "changeOI": 3902,
+            "iv": 19.23,
+            "volume": 59208,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1338.7,
+            "askPrice": 1373.25,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 48.18,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.65,
+            "bidPrice": 2.65,
+            "askPrice": 2.7,
+            "openInterest": 5079,
+            "changeOI": 3227,
+            "iv": 18.87,
+            "volume": 38317,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1300.0,
+            "bidPrice": 1303.65,
+            "askPrice": 1309.6,
+            "openInterest": 1664,
+            "changeOI": -24,
+            "iv": 0.0,
+            "volume": 153,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2.95,
+            "bidPrice": 2.9,
+            "askPrice": 2.95,
+            "openInterest": 84590,
+            "changeOI": 24125,
+            "iv": 18.52,
+            "volume": 151614,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1208.9,
+            "bidPrice": 1250.0,
+            "askPrice": 1262.5,
+            "openInterest": 99,
+            "changeOI": 1,
+            "iv": 0.0,
+            "volume": 2,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 3.15,
+            "bidPrice": 3.15,
+            "askPrice": 3.2,
+            "openInterest": 5231,
+            "changeOI": 2346,
+            "iv": 18.11,
+            "volume": 37989,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1189.5,
+            "askPrice": 1223.7,
+            "openInterest": 256,
+            "changeOI": 0,
+            "iv": 44.96,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 3.4,
+            "bidPrice": 3.35,
+            "askPrice": 3.4,
+            "openInterest": 33869,
+            "changeOI": 1327,
+            "iv": 17.55,
+            "volume": 95499,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1144.4,
+            "bidPrice": 1151.25,
+            "askPrice": 1167.3,
+            "openInterest": 12,
+            "changeOI": 1,
+            "iv": 0.0,
+            "volume": 4,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 3.8,
+            "bidPrice": 3.75,
+            "askPrice": 3.8,
+            "openInterest": 8976,
+            "changeOI": 3104,
+            "iv": 17.24,
+            "volume": 62233,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1106.0,
+            "bidPrice": 1105.05,
+            "askPrice": 1110.55,
+            "openInterest": 77,
+            "changeOI": 1,
+            "iv": 0.0,
+            "volume": 3,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 4.2,
+            "bidPrice": 4.15,
+            "askPrice": 4.2,
+            "openInterest": 40572,
+            "changeOI": 11012,
+            "iv": 16.88,
+            "volume": 169992,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24750.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1041.5,
+            "askPrice": 1074.95,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 42.32,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 4.85,
+            "bidPrice": 4.85,
+            "askPrice": 4.9,
+            "openInterest": 13758,
+            "changeOI": 5142,
+            "iv": 16.57,
+            "volume": 85012,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24800.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1016.0,
+            "bidPrice": 1007.2,
+            "askPrice": 1012.65,
+            "openInterest": 337,
+            "changeOI": 2,
+            "iv": 13.8,
+            "volume": 69,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 5.7,
+            "bidPrice": 5.7,
+            "askPrice": 5.75,
+            "openInterest": 80164,
+            "changeOI": 3193,
+            "iv": 16.3,
+            "volume": 231180,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 956.45,
+            "askPrice": 988.15,
+            "openInterest": 10,
+            "changeOI": 0,
+            "iv": 38.97,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 6.45,
+            "bidPrice": 6.35,
+            "askPrice": 6.4,
+            "openInterest": 14368,
+            "changeOI": 6061,
+            "iv": 15.91,
+            "volume": 108758,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 910.15,
+            "bidPrice": 911.1,
+            "askPrice": 914.1,
+            "openInterest": 264,
+            "changeOI": 3,
+            "iv": 0.0,
+            "volume": 66,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 7.5,
+            "bidPrice": 7.4,
+            "askPrice": 7.45,
+            "openInterest": 33402,
+            "changeOI": 7091,
+            "iv": 15.6,
+            "volume": 164634,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 24950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.0,
+            "bidPrice": 859.55,
+            "askPrice": 868.2,
+            "openInterest": 20,
+            "changeOI": 0,
+            "iv": 37.61,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 8.9,
+            "bidPrice": 8.75,
+            "askPrice": 8.8,
+            "openInterest": 11972,
+            "changeOI": 5143,
+            "iv": 15.39,
+            "volume": 87975,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 810.0,
+            "bidPrice": 814.8,
+            "askPrice": 817.75,
+            "openInterest": 5004,
+            "changeOI": -571,
+            "iv": 12.64,
+            "volume": 4066,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 10.4,
+            "bidPrice": 10.4,
+            "askPrice": 10.45,
+            "openInterest": 104839,
+            "changeOI": 27682,
+            "iv": 15.15,
+            "volume": 358231,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 761.8,
+            "bidPrice": 766.05,
+            "askPrice": 770.5,
+            "openInterest": 56,
+            "changeOI": 20,
+            "iv": 0.0,
+            "volume": 60,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 12.55,
+            "bidPrice": 12.55,
+            "askPrice": 12.6,
+            "openInterest": 14262,
+            "changeOI": 6577,
+            "iv": 14.95,
+            "volume": 97449,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 713.95,
+            "bidPrice": 719.15,
+            "askPrice": 723.25,
+            "openInterest": 719,
+            "changeOI": -42,
+            "iv": 15.3,
+            "volume": 298,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 15.2,
+            "bidPrice": 15.15,
+            "askPrice": 15.2,
+            "openInterest": 45382,
+            "changeOI": 17585,
+            "iv": 14.76,
+            "volume": 242035,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 674.6,
+            "bidPrice": 672.2,
+            "askPrice": 675.45,
+            "openInterest": 185,
+            "changeOI": 21,
+            "iv": 12.82,
+            "volume": 139,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 18.3,
+            "bidPrice": 18.35,
+            "askPrice": 18.4,
+            "openInterest": 19690,
+            "changeOI": 9619,
+            "iv": 14.6,
+            "volume": 124840,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 622.55,
+            "bidPrice": 626.85,
+            "askPrice": 628.65,
+            "openInterest": 1939,
+            "changeOI": 160,
+            "iv": 14.81,
+            "volume": 3547,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 22.15,
+            "bidPrice": 22.15,
+            "askPrice": 22.25,
+            "openInterest": 89679,
+            "changeOI": 34543,
+            "iv": 14.4,
+            "volume": 359598,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 592.55,
+            "bidPrice": 580.3,
+            "askPrice": 584.2,
+            "openInterest": 229,
+            "changeOI": 45,
+            "iv": 14.62,
+            "volume": 209,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 27.1,
+            "bidPrice": 26.9,
+            "askPrice": 27.0,
+            "openInterest": 21460,
+            "changeOI": 8465,
+            "iv": 14.29,
+            "volume": 173694,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 538.6,
+            "bidPrice": 537.4,
+            "askPrice": 538.9,
+            "openInterest": 1795,
+            "changeOI": 153,
+            "iv": 13.46,
+            "volume": 2867,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 32.65,
+            "bidPrice": 32.7,
+            "askPrice": 32.85,
+            "openInterest": 66043,
+            "changeOI": 3638,
+            "iv": 14.21,
+            "volume": 361951,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 491.6,
+            "bidPrice": 495.45,
+            "askPrice": 496.9,
+            "openInterest": 518,
+            "changeOI": 135,
+            "iv": 14.37,
+            "volume": 1274,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 39.75,
+            "bidPrice": 39.4,
+            "askPrice": 39.55,
+            "openInterest": 29815,
+            "changeOI": 19616,
+            "iv": 14.1,
+            "volume": 212158,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 453.15,
+            "bidPrice": 452.9,
+            "askPrice": 454.1,
+            "openInterest": 2316,
+            "changeOI": 750,
+            "iv": 14.31,
+            "volume": 7172,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 47.75,
+            "bidPrice": 47.6,
+            "askPrice": 47.75,
+            "openInterest": 54582,
+            "changeOI": 12558,
+            "iv": 14.01,
+            "volume": 359059,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 412.4,
+            "bidPrice": 412.7,
+            "askPrice": 413.9,
+            "openInterest": 783,
+            "changeOI": 428,
+            "iv": 14.13,
+            "volume": 3646,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 57.55,
+            "bidPrice": 57.15,
+            "askPrice": 57.3,
+            "openInterest": 21166,
+            "changeOI": 8108,
+            "iv": 13.92,
+            "volume": 222011,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 374.25,
+            "bidPrice": 374.8,
+            "askPrice": 375.6,
+            "openInterest": 18293,
+            "changeOI": 3063,
+            "iv": 14.13,
+            "volume": 41132,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 68.2,
+            "bidPrice": 68.0,
+            "askPrice": 68.2,
+            "openInterest": 87974,
+            "changeOI": 19419,
+            "iv": 13.84,
+            "volume": 719137,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 336.75,
+            "bidPrice": 336.7,
+            "askPrice": 337.6,
+            "openInterest": 2675,
+            "changeOI": 1871,
+            "iv": 14.0,
+            "volume": 14630,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 81.3,
+            "bidPrice": 81.25,
+            "askPrice": 81.45,
+            "openInterest": 38408,
+            "changeOI": 28265,
+            "iv": 13.75,
+            "volume": 320710,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 301.85,
+            "bidPrice": 301.4,
+            "askPrice": 302.2,
+            "openInterest": 11023,
+            "changeOI": 6705,
+            "iv": 13.9,
+            "volume": 76696,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 95.8,
+            "bidPrice": 95.55,
+            "askPrice": 95.8,
+            "openInterest": 72948,
+            "changeOI": 32517,
+            "iv": 13.71,
+            "volume": 640796,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 269.65,
+            "bidPrice": 268.95,
+            "askPrice": 269.7,
+            "openInterest": 6746,
+            "changeOI": 4911,
+            "iv": 13.92,
+            "volume": 63082,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 113.35,
+            "bidPrice": 113.0,
+            "askPrice": 113.3,
+            "openInterest": 51466,
+            "changeOI": 20619,
+            "iv": 13.68,
+            "volume": 450213,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 238.9,
+            "bidPrice": 238.25,
+            "askPrice": 238.85,
+            "openInterest": 33302,
+            "changeOI": 23403,
+            "iv": 13.86,
+            "volume": 374061,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 132.45,
+            "bidPrice": 132.2,
+            "askPrice": 132.55,
+            "openInterest": 88751,
+            "changeOI": 43013,
+            "iv": 13.61,
+            "volume": 1017456,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25750.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 209.7,
+            "bidPrice": 209.45,
+            "askPrice": 210.0,
+            "openInterest": 37978,
+            "changeOI": 34481,
+            "iv": 13.84,
+            "volume": 464244,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 153.5,
+            "bidPrice": 153.5,
+            "askPrice": 153.9,
+            "openInterest": 72472,
+            "changeOI": 60172,
+            "iv": 13.59,
+            "volume": 900189,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25800.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 183.5,
+            "bidPrice": 183.2,
+            "askPrice": 183.5,
+            "openInterest": 133319,
+            "changeOI": 112850,
+            "iv": 13.81,
+            "volume": 1208963,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 176.6,
+            "bidPrice": 176.6,
+            "askPrice": 177.05,
+            "openInterest": 136799,
+            "changeOI": 91781,
+            "iv": 13.57,
+            "volume": 1730386,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 159.4,
+            "bidPrice": 159.1,
+            "askPrice": 159.4,
+            "openInterest": 68436,
+            "changeOI": 60407,
+            "iv": 13.74,
+            "volume": 652721,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 202.2,
+            "bidPrice": 201.7,
+            "askPrice": 202.15,
+            "openInterest": 41096,
+            "changeOI": 25235,
+            "iv": 13.48,
+            "volume": 671033,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 137.25,
+            "bidPrice": 136.9,
+            "askPrice": 137.25,
+            "openInterest": 110854,
+            "changeOI": 71005,
+            "iv": 13.73,
+            "volume": 755844,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 230.0,
+            "bidPrice": 229.35,
+            "askPrice": 229.9,
+            "openInterest": 49491,
+            "changeOI": 5322,
+            "iv": 13.49,
+            "volume": 563667,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 25950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 117.25,
+            "bidPrice": 116.95,
+            "askPrice": 117.25,
+            "openInterest": 54666,
+            "changeOI": 30674,
+            "iv": 13.69,
+            "volume": 330967,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 261.4,
+            "bidPrice": 259.25,
+            "askPrice": 259.85,
+            "openInterest": 13726,
+            "changeOI": -2152,
+            "iv": 13.43,
+            "volume": 122051,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 99.2,
+            "bidPrice": 98.85,
+            "askPrice": 99.15,
+            "openInterest": 155606,
+            "changeOI": 56456,
+            "iv": 13.66,
+            "volume": 862297,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 292.8,
+            "bidPrice": 292.25,
+            "askPrice": 292.95,
+            "openInterest": 53944,
+            "changeOI": -32645,
+            "iv": 13.36,
+            "volume": 282767,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 83.05,
+            "bidPrice": 83.05,
+            "askPrice": 83.3,
+            "openInterest": 54312,
+            "changeOI": 37454,
+            "iv": 13.6,
+            "volume": 303035,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 327.15,
+            "bidPrice": 325.45,
+            "askPrice": 326.3,
+            "openInterest": 5459,
+            "changeOI": -336,
+            "iv": 13.41,
+            "volume": 29823,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 69.05,
+            "bidPrice": 69.05,
+            "askPrice": 69.25,
+            "openInterest": 81715,
+            "changeOI": 42487,
+            "iv": 13.56,
+            "volume": 418942,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 363.9,
+            "bidPrice": 362.5,
+            "askPrice": 363.5,
+            "openInterest": 17746,
+            "changeOI": 1783,
+            "iv": 13.42,
+            "volume": 44756,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 57.4,
+            "bidPrice": 57.25,
+            "askPrice": 57.45,
+            "openInterest": 27081,
+            "changeOI": 17017,
+            "iv": 13.57,
+            "volume": 239703,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 401.4,
+            "bidPrice": 400.1,
+            "askPrice": 401.2,
+            "openInterest": 1940,
+            "changeOI": 500,
+            "iv": 13.36,
+            "volume": 7344,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 47.4,
+            "bidPrice": 47.3,
+            "askPrice": 47.45,
+            "openInterest": 83519,
+            "changeOI": 35114,
+            "iv": 13.54,
+            "volume": 541330,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 439.85,
+            "bidPrice": 439.0,
+            "askPrice": 440.05,
+            "openInterest": 8868,
+            "changeOI": 517,
+            "iv": 13.31,
+            "volume": 19415,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 38.55,
+            "bidPrice": 38.35,
+            "askPrice": 38.5,
+            "openInterest": 26535,
+            "changeOI": 17345,
+            "iv": 13.55,
+            "volume": 183483,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 487.0,
+            "bidPrice": 481.8,
+            "askPrice": 483.2,
+            "openInterest": 912,
+            "changeOI": 226,
+            "iv": 12.87,
+            "volume": 3174,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 31.35,
+            "bidPrice": 31.35,
+            "askPrice": 31.45,
+            "openInterest": 67307,
+            "changeOI": 21033,
+            "iv": 13.55,
+            "volume": 343316,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 525.4,
+            "bidPrice": 522.9,
+            "askPrice": 524.85,
+            "openInterest": 4955,
+            "changeOI": -57,
+            "iv": 12.25,
+            "volume": 4766,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 25.3,
+            "bidPrice": 25.3,
+            "askPrice": 25.35,
+            "openInterest": 25716,
+            "changeOI": 11282,
+            "iv": 13.56,
+            "volume": 174122,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 569.65,
+            "bidPrice": 566.9,
+            "askPrice": 569.45,
+            "openInterest": 486,
+            "changeOI": 192,
+            "iv": 14.19,
+            "volume": 1229,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 20.45,
+            "bidPrice": 20.45,
+            "askPrice": 20.5,
+            "openInterest": 103056,
+            "changeOI": 54636,
+            "iv": 13.59,
+            "volume": 386615,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 616.5,
+            "bidPrice": 610.45,
+            "askPrice": 613.7,
+            "openInterest": 1803,
+            "changeOI": 188,
+            "iv": 13.74,
+            "volume": 2252,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 16.75,
+            "bidPrice": 16.7,
+            "askPrice": 16.8,
+            "openInterest": 22577,
+            "changeOI": 9835,
+            "iv": 13.7,
+            "volume": 127705,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 645.0,
+            "bidPrice": 657.4,
+            "askPrice": 661.55,
+            "openInterest": 342,
+            "changeOI": 123,
+            "iv": 14.38,
+            "volume": 474,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 13.65,
+            "bidPrice": 13.6,
+            "askPrice": 13.65,
+            "openInterest": 113045,
+            "changeOI": 21921,
+            "iv": 13.78,
+            "volume": 394649,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 709.25,
+            "bidPrice": 704.05,
+            "askPrice": 706.2,
+            "openInterest": 20347,
+            "changeOI": 998,
+            "iv": 13.43,
+            "volume": 5810,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 11.15,
+            "bidPrice": 11.1,
+            "askPrice": 11.15,
+            "openInterest": 21128,
+            "changeOI": 6504,
+            "iv": 13.91,
+            "volume": 112173,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 753.9,
+            "bidPrice": 750.95,
+            "askPrice": 755.95,
+            "openInterest": 370,
+            "changeOI": 85,
+            "iv": 15.81,
+            "volume": 219,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 9.15,
+            "bidPrice": 9.1,
+            "askPrice": 9.15,
+            "openInterest": 70971,
+            "changeOI": 14688,
+            "iv": 14.02,
+            "volume": 234745,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 796.9,
+            "bidPrice": 800.1,
+            "askPrice": 803.55,
+            "openInterest": 634,
+            "changeOI": 39,
+            "iv": 13.35,
+            "volume": 533,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 7.65,
+            "bidPrice": 7.65,
+            "askPrice": 7.7,
+            "openInterest": 27009,
+            "changeOI": 15739,
+            "iv": 14.2,
+            "volume": 113884,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 852.25,
+            "bidPrice": 846.9,
+            "askPrice": 852.4,
+            "openInterest": 70,
+            "changeOI": 41,
+            "iv": 15.92,
+            "volume": 65,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 6.5,
+            "bidPrice": 6.5,
+            "askPrice": 6.55,
+            "openInterest": 51088,
+            "changeOI": -12042,
+            "iv": 14.46,
+            "volume": 251521,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 904.2,
+            "bidPrice": 895.9,
+            "askPrice": 900.6,
+            "openInterest": 246,
+            "changeOI": 38,
+            "iv": 13.34,
+            "volume": 176,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26750.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 5.65,
+            "bidPrice": 5.6,
+            "askPrice": 5.65,
+            "openInterest": 20619,
+            "changeOI": 9835,
+            "iv": 14.7,
+            "volume": 97609,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 896.3,
+            "bidPrice": 944.1,
+            "askPrice": 951.25,
+            "openInterest": 10,
+            "changeOI": 1,
+            "iv": 0.0,
+            "volume": 3,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26800.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 4.85,
+            "bidPrice": 4.85,
+            "askPrice": 4.9,
+            "openInterest": 48434,
+            "changeOI": 14802,
+            "iv": 15.0,
+            "volume": 206659,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 995.1,
+            "bidPrice": 993.05,
+            "askPrice": 998.35,
+            "openInterest": 105,
+            "changeOI": 6,
+            "iv": 17.48,
+            "volume": 98,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 4.3,
+            "bidPrice": 4.3,
+            "askPrice": 4.35,
+            "openInterest": 16116,
+            "changeOI": 6014,
+            "iv": 15.3,
+            "volume": 88448,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1027.15,
+            "askPrice": 1050.8,
+            "openInterest": 6,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 3.85,
+            "bidPrice": 3.85,
+            "askPrice": 3.9,
+            "openInterest": 68999,
+            "changeOI": 34386,
+            "iv": 15.68,
+            "volume": 192623,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1081.0,
+            "bidPrice": 1082.05,
+            "askPrice": 1104.35,
+            "openInterest": 78,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 17,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 26950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 3.45,
+            "bidPrice": 3.4,
+            "askPrice": 3.45,
+            "openInterest": 18637,
+            "changeOI": 10039,
+            "iv": 15.91,
+            "volume": 56654,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1114.85,
+            "bidPrice": 1135.7,
+            "askPrice": 1154.8,
+            "openInterest": 133,
+            "changeOI": -1,
+            "iv": 0.0,
+            "volume": 5,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 3.05,
+            "bidPrice": 3.05,
+            "askPrice": 3.1,
+            "openInterest": 106696,
+            "changeOI": 16422,
+            "iv": 16.24,
+            "volume": 280122,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1185.25,
+            "bidPrice": 1191.25,
+            "askPrice": 1197.2,
+            "openInterest": 1861,
+            "changeOI": -3,
+            "iv": 15.3,
+            "volume": 209,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2.65,
+            "bidPrice": 2.65,
+            "askPrice": 2.7,
+            "openInterest": 7207,
+            "changeOI": 2078,
+            "iv": 16.44,
+            "volume": 29806,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1232.5,
+            "askPrice": 1266.35,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2.35,
+            "bidPrice": 2.3,
+            "askPrice": 2.35,
+            "openInterest": 38446,
+            "changeOI": -1957,
+            "iv": 16.77,
+            "volume": 150908,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1300.5,
+            "bidPrice": 1285.45,
+            "askPrice": 1297.25,
+            "openInterest": 9,
+            "changeOI": 0,
+            "iv": 23.32,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 2.25,
+            "bidPrice": 2.2,
+            "askPrice": 2.25,
+            "openInterest": 6837,
+            "changeOI": 601,
+            "iv": 17.17,
+            "volume": 26316,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1331.75,
+            "askPrice": 1365.7,
+            "openInterest": 1,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.9,
+            "bidPrice": 1.9,
+            "askPrice": 1.95,
+            "openInterest": 43579,
+            "changeOI": 5730,
+            "iv": 17.45,
+            "volume": 102201,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1381.35,
+            "askPrice": 1415.7,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.85,
+            "bidPrice": 1.8,
+            "askPrice": 1.85,
+            "openInterest": 8799,
+            "changeOI": 4366,
+            "iv": 17.86,
+            "volume": 24936,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1450.15,
+            "bidPrice": 1431.25,
+            "askPrice": 1465.8,
+            "openInterest": 1,
+            "changeOI": 0,
+            "iv": 25.34,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.8,
+            "bidPrice": 1.75,
+            "askPrice": 1.8,
+            "openInterest": 46210,
+            "changeOI": 16227,
+            "iv": 18.26,
+            "volume": 101153,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1550.0,
+            "bidPrice": 1424.4,
+            "askPrice": 1505.35,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 36.0,
+            "volume": 1,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.7,
+            "bidPrice": 1.65,
+            "askPrice": 1.7,
+            "openInterest": 4707,
+            "changeOI": 2055,
+            "iv": 18.72,
+            "volume": 18587,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1421.35,
+            "askPrice": 1628.8,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.55,
+            "bidPrice": 1.5,
+            "askPrice": 1.55,
+            "openInterest": 23938,
+            "changeOI": 1409,
+            "iv": 19.02,
+            "volume": 48086,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1426.05,
+            "askPrice": 1667.8,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.45,
+            "bidPrice": 1.45,
+            "askPrice": 1.5,
+            "openInterest": 1628,
+            "changeOI": 150,
+            "iv": 19.46,
+            "volume": 5571,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1473.05,
+            "askPrice": 1709.3,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.4,
+            "bidPrice": 1.35,
+            "askPrice": 1.4,
+            "openInterest": 134963,
+            "changeOI": 23409,
+            "iv": 19.89,
+            "volume": 152036,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 1750.0,
+            "bidPrice": 1683.45,
+            "askPrice": 1706.05,
+            "openInterest": 544,
+            "changeOI": 0,
+            "iv": 39.32,
+            "volume": 13,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.25,
+            "bidPrice": 1.2,
+            "askPrice": 1.25,
+            "openInterest": 1217,
+            "changeOI": 444,
+            "iv": 20.14,
+            "volume": 4245,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1566.25,
+            "askPrice": 1815.1,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.05,
+            "bidPrice": 1.05,
+            "askPrice": 1.1,
+            "openInterest": 42914,
+            "changeOI": -825,
+            "iv": 20.25,
+            "volume": 40076,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1607.85,
+            "askPrice": 1874.1,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 1.05,
+            "bidPrice": 1.0,
+            "askPrice": 1.05,
+            "openInterest": 3207,
+            "changeOI": 492,
+            "iv": 20.53,
+            "volume": 8623,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1659.4,
+            "askPrice": 1904.9,
+            "openInterest": 1,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.9,
+            "bidPrice": 0.9,
+            "askPrice": 0.95,
+            "openInterest": 44903,
+            "changeOI": 527,
+            "iv": 20.89,
+            "volume": 74125,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1693.9,
+            "askPrice": 1939.7,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27750.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.95,
+            "bidPrice": 0.95,
+            "askPrice": 1.0,
+            "openInterest": 4598,
+            "changeOI": 454,
+            "iv": 21.37,
+            "volume": 7017,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1749.45,
+            "askPrice": 2028.2,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27800.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.9,
+            "bidPrice": 0.9,
+            "askPrice": 0.95,
+            "openInterest": 46425,
+            "changeOI": -4571,
+            "iv": 21.72,
+            "volume": 62031,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1922.85,
+            "askPrice": 2054.75,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27850.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.9,
+            "bidPrice": 0.85,
+            "askPrice": 0.9,
+            "openInterest": 3757,
+            "changeOI": 1134,
+            "iv": 22.31,
+            "volume": 6595,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1906.4,
+            "askPrice": 2106.4,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27900.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 28664,
+            "changeOI": -390,
+            "iv": 22.38,
+            "volume": 61761,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1880.5,
+            "askPrice": 2158.7,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 27950.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.85,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 1068,
+            "changeOI": 620,
+            "iv": 22.85,
+            "volume": 3455,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 1923.2,
+            "askPrice": 2262.6,
+            "openInterest": 6,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28000.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 59599,
+            "changeOI": 1302,
+            "iv": 23.31,
+            "volume": 92598,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 2150.0,
+            "bidPrice": 2184.55,
+            "askPrice": 2206.95,
+            "openInterest": 41,
+            "changeOI": 12,
+            "iv": 0.0,
+            "volume": 25,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28050.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 1282,
+            "changeOI": 219,
+            "iv": 23.91,
+            "volume": 2106,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2027.15,
+            "askPrice": 2345.85,
+            "openInterest": 8,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28100.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 11339,
+            "changeOI": 712,
+            "iv": 24.22,
+            "volume": 16106,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2073.2,
+            "askPrice": 2421.5,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28150.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.85,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 263,
+            "changeOI": 135,
+            "iv": 24.82,
+            "volume": 395,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2126.8,
+            "askPrice": 2483.05,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28200.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 1730,
+            "changeOI": -731,
+            "iv": 25.13,
+            "volume": 8186,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2165.95,
+            "askPrice": 2477.7,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28250.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 243,
+            "changeOI": 89,
+            "iv": 25.58,
+            "volume": 586,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2361.25,
+            "askPrice": 2511.85,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28300.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 1203,
+            "changeOI": 655,
+            "iv": 26.03,
+            "volume": 5248,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2258.35,
+            "askPrice": 2629.05,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28350.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.85,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 620,
+            "changeOI": 153,
+            "iv": 26.63,
+            "volume": 669,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2329.45,
+            "askPrice": 2627.45,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28400.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 1641,
+            "changeOI": 817,
+            "iv": 26.92,
+            "volume": 3126,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2531.4,
+            "askPrice": 2668.3,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28450.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 631,
+            "changeOI": 563,
+            "iv": 27.37,
+            "volume": 749,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2398.25,
+            "askPrice": 2728.95,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28500.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.75,
+            "bidPrice": 0.7,
+            "askPrice": 0.75,
+            "openInterest": 5672,
+            "changeOI": 591,
+            "iv": 27.64,
+            "volume": 15867,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2668.45,
+            "askPrice": 2702.65,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28550.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.8,
+            "askPrice": 0.85,
+            "openInterest": 221,
+            "changeOI": 130,
+            "iv": 28.25,
+            "volume": 597,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2488.85,
+            "askPrice": 2889.2,
+            "openInterest": 3,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28600.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.8,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 1459,
+            "changeOI": 1025,
+            "iv": 28.69,
+            "volume": 3534,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2536.6,
+            "askPrice": 2878.0,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28650.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.75,
+            "bidPrice": 0.75,
+            "askPrice": 0.8,
+            "openInterest": 450,
+            "changeOI": 449,
+            "iv": 28.95,
+            "volume": 2370,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2584.85,
+            "askPrice": 2928.3,
+            "openInterest": 2,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        },
+        {
+          "strike": 28700.0,
+          "expiry": "22-Dec-2026",
+          "row_timestamp": "16-Dec-2026 11:20:48",
+          "CE": {
+            "lastPrice": 0.75,
+            "bidPrice": 0.7,
+            "askPrice": 0.75,
+            "openInterest": 4806,
+            "changeOI": 643,
+            "iv": 29.39,
+            "volume": 10123,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          },
+          "quote_timestamp": "16-Dec-2026 11:20:48",
+          "PE": {
+            "lastPrice": 0.0,
+            "bidPrice": 2645.8,
+            "askPrice": 2978.85,
+            "openInterest": 4,
+            "changeOI": 0,
+            "iv": 0.0,
+            "volume": 0,
+            "quote_timestamp": "16-Dec-2026 11:20:48",
+            "row_timestamp": "16-Dec-2026 11:20:48"
+          }
+        }
+      ]
+    },
+    "source": "nse",
+    "retrieved_at": "2026-12-16T05:52:09.246148+00:00",
+    "quote_timestamp": "16-Dec-2026 11:20:48",
+    "diagnostics": {
+      "schema_version": 1,
+      "retrieved_at": "2026-12-16T05:52:09.246148+00:00",
+      "symbol": "NIFTY",
+      "underlying": 25780.5,
+      "requested_expiries": [
+        "22-Dec-2026",
+        "29-Dec-2026"
+      ],
+      "responses": [
+        {
+          "requested_expiry": "22-Dec-2026",
+          "path": "/api/option-chain-v3",
+          "http_status": 200,
+          "success": true,
+          "strike_rows": 118,
+          "ce_records": 118,
+          "pe_records": 118,
+          "validation_failures": [],
+          "raw_expiry_dates": [
+            "22-Dec-2026",
+            "29-Dec-2026",
+            "05-Jan-2027",
+            "12-Jan-2027",
+            "19-Jan-2027",
+            "25-Jan-2027",
+            "23-Feb-2027",
+            "30-Mar-2027",
+            "29-Jun-2027",
+            "28-Sep-2027",
+            "28-Dec-2027",
+            "27-Jun-2028",
+            "26-Dec-2028",
+            "26-Jun-2029",
+            "24-Dec-2029",
+            "25-Jun-2030",
+            "31-Dec-2030",
+            "24-Jun-2031"
+          ]
+        },
+        {
+          "requested_expiry": "29-Dec-2026",
+          "path": "/api/option-chain-v3",
+          "http_status": 200,
+          "success": false,
+          "strike_rows": 0,
+          "ce_records": 0,
+          "pe_records": 0,
+          "validation_failures": [
+            "missing_symbol_identity"
+          ],
+          "failure_reason": "missing_symbol_identity"
+        },
+        {
+          "requested_expiry": null,
+          "path": "/api/option-chain-indices",
+          "http_status": 404,
+          "success": false,
+          "strike_rows": 0,
+          "ce_records": 0,
+          "pe_records": 0,
+          "validation_failures": [],
+          "failure_reason": "endpoint_not_found"
+        }
+      ],
+      "expiry_status": {
+        "22-Dec-2026": {
+          "expiry": "22-Dec-2026",
+          "listed_by_exchange": true,
+          "strike_rows": 118,
+          "ce_records": 118,
+          "pe_records": 118,
+          "usable": true,
+          "reason": "usable_strikes"
+        },
+        "29-Dec-2026": {
+          "expiry": "29-Dec-2026",
+          "listed_by_exchange": true,
+          "strike_rows": 0,
+          "ce_records": 0,
+          "pe_records": 0,
+          "usable": false,
+          "reason": "zero_strikes_for_expiry"
+        }
+      },
+      "freshness": {
+        "ttl_minutes": 15,
+        "fresh": true
+      }
+    },
+    "retrieval": {
+      "requested_mode": "nse",
+      "provider": "nse"
+    },
+    "provider": "nse"
+  },
+  "option_chain_diagnostic": {
+    "schema_version": 1,
+    "retrieved_at": "2026-12-16T05:52:09.246148+00:00",
+    "symbol": "NIFTY",
+    "underlying": 25780.5,
+    "requested_expiries": [
+      "22-Dec-2026",
+      "29-Dec-2026"
+    ],
+    "responses": [
+      {
+        "requested_expiry": "22-Dec-2026",
+        "path": "/api/option-chain-v3",
+        "http_status": 200,
+        "success": true,
+        "strike_rows": 118,
+        "ce_records": 118,
+        "pe_records": 118,
+        "validation_failures": [],
+        "raw_expiry_dates": [
+          "22-Dec-2026",
+          "29-Dec-2026",
+          "05-Jan-2027",
+          "12-Jan-2027",
+          "19-Jan-2027",
+          "25-Jan-2027",
+          "23-Feb-2027",
+          "30-Mar-2027",
+          "29-Jun-2027",
+          "28-Sep-2027",
+          "28-Dec-2027",
+          "27-Jun-2028",
+          "26-Dec-2028",
+          "26-Jun-2029",
+          "24-Dec-2029",
+          "25-Jun-2030",
+          "31-Dec-2030",
+          "24-Jun-2031"
+        ]
+      },
+      {
+        "requested_expiry": "29-Dec-2026",
+        "path": "/api/option-chain-v3",
+        "http_status": 200,
+        "success": false,
+        "strike_rows": 0,
+        "ce_records": 0,
+        "pe_records": 0,
+        "validation_failures": [
+          "missing_symbol_identity"
+        ],
+        "failure_reason": "missing_symbol_identity"
+      },
+      {
+        "requested_expiry": null,
+        "path": "/api/option-chain-indices",
+        "http_status": 404,
+        "success": false,
+        "strike_rows": 0,
+        "ce_records": 0,
+        "pe_records": 0,
+        "validation_failures": [],
+        "failure_reason": "endpoint_not_found"
+      }
+    ],
+    "expiry_status": {
+      "22-Dec-2026": {
+        "expiry": "22-Dec-2026",
+        "listed_by_exchange": true,
+        "strike_rows": 118,
+        "ce_records": 118,
+        "pe_records": 118,
+        "usable": true,
+        "reason": "usable_strikes"
+      },
+      "29-Dec-2026": {
+        "expiry": "29-Dec-2026",
+        "listed_by_exchange": true,
+        "strike_rows": 0,
+        "ce_records": 0,
+        "pe_records": 0,
+        "usable": false,
+        "reason": "zero_strikes_for_expiry"
+      }
+    },
+    "freshness": {
+      "ttl_minutes": 15,
+      "fresh": true
+    },
+    "retrieval": {},
+    "http_retrieved_at": "2026-12-16T05:52:09.246148+00:00",
+    "selected_expiry": "22-Dec-2026",
+    "timestamp_diagnostics": {
+      "fresh": true,
+      "max_age_minutes": 15.0,
+      "fresh_contracts": 236,
+      "stale_contracts": 0,
+      "bad_timestamp_contracts": 0,
+      "quote_timestamp_source": "exchange_record_or_option_leg"
+    },
+    "selected_expiry_raw": "22-Dec-2026",
+    "selected_expiry_status": {
+      "expiry": "22-Dec-2026",
+      "listed_by_exchange": true,
+      "strike_rows": 118,
+      "ce_records": 118,
+      "pe_records": 118,
+      "usable": true,
+      "reason": "usable_strikes"
+    },
+    "lot_size_diagnostic": {
+      "valid": true,
+      "source": "configured_verified_specs",
+      "lot_size": 65,
+      "provenance": "NIFTY NSE/MegaBull contract specification effective 2026",
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31"
+    },
+    "quote_errors": [],
+    "valid": true,
+    "failure_reason": "no_exact_eligible_long_contract",
+    "rejected_signals": [
+      {
+        "strategy": "ORB",
+        "reason": "demand_supply_confirmation_failed",
+        "details": [
+          "signal did not react at fresh supply zone"
+        ]
+      }
+    ]
+  },
+  "options_pnl_readiness": "NOT_READY_FOR_OPTIONS_PNL",
+  "historical_options_pnl": "NOT_READY",
+  "universe": "NIFTY",
+  "timeframe": "5m",
+  "scanned": 1,
+  "requested": 1,
+  "failed": 0,
+  "actionable": 0,
+  "executed": false,
+  "option_underlying": "NIFTY",
+  "strategies": [
+    "orb",
+    "orb_retest",
+    "mean_reversion",
+    "opening_range_reversion",
+    "smc_liquidity"
+  ],
+  "demand_supply": {
+    "enabled": true,
+    "context": "NIFTY 5m"
+  },
+  "intraday_data_diagnostic": {
+    "valid": true,
+    "rows": 4199,
+    "current_date_rows": 25,
+    "max_age_minutes": 15.0,
+    "latest_timestamp": "2026-12-16T11:15:00+05:30",
+    "latest_completion_timestamp": "2026-12-16T11:20:00+05:30",
+    "errors": [],
+    "ignored_rows": {
+      "outside_session": 172,
+      "future_or_incomplete": 1
+    },
+    "timestamp_timezone": "Asia/Kolkata",
+    "source": {
+      "source": "yfinance",
+      "symbol": "^NSEI",
+      "fetched_at": "2026-12-16T05:52:06.572885+00:00"
+    }
+  },
+  "strategy_diagnostics": {
+    "orb": {
+      "status": "signal",
+      "signals": 1
+    },
+    "orb_retest": {
+      "status": "no_signal",
+      "signals": 0
+    },
+    "mean_reversion": {
+      "status": "no_signal",
+      "signals": 0
+    },
+    "opening_range_reversion": {
+      "status": "no_signal",
+      "signals": 0
+    },
+    "smc_liquidity": {
+      "status": "no_signal",
+      "signals": 0
+    }
+  },
+  "execution_ready": false,
+  "execution_blocked_reason": "options_intraday plans are rebuilt during the live session"
+}
