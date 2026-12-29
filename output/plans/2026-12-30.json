@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-28T20:28:17.553147+00:00",
+  "generated_at": "2026-12-29T17:42:58.623386+00:00",
   "trading_mode": "options_intraday",
   "asset": "options",
   "candidates": [],
@@ -34,12 +34,12 @@
   "intraday_data_diagnostic": {
     "valid": false,
     "rows": 4246,
-    "current_date_rows": 0,
+    "current_date_rows": 72,
     "max_age_minutes": 15.0,
-    "latest_timestamp": null,
-    "latest_completion_timestamp": null,
+    "latest_timestamp": "2026-12-29T15:10:00+05:30",
+    "latest_completion_timestamp": "2026-12-29T15:15:00+05:30",
     "errors": [
-      "no_completed_bar_for_current_ist_date"
+      "stale_latest_bar:478.0m"
     ],
     "ignored_rows": {
       "outside_session": 177,
@@ -49,7 +49,7 @@
     "source": {
       "source": "yfinance",
       "symbol": "^NSEI",
-      "fetched_at": "2026-12-28T20:28:17.959925+00:00"
+      "fetched_at": "2026-12-29T17:42:59.298705+00:00"
     }
   },
   "execution_ready": false,
